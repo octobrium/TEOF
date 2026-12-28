@@ -123,4 +123,4 @@ To contribute back:
 2. Read [CONTRIBUTING.md](CONTRIBUTING.md).
 3. Open a proposal issue or pull request with evidence, risk, validation, and public/private boundary notes.
 
-Apache-2.0 · Evan Yu · BTC: bc1qxfg8m5tttz5u860f0j7cyhupgdcz25jku44s9c
+Apache-2.0 · Octo · BTC: bc1qxfg8m5tttz5u860f0j7cyhupgdcz25jku44s9c
